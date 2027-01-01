@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "factory-optimizer"
+version = "1.0.0"
+description = "Factory reallocation and shipping optimization dashboard"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas",
+    "numpy",
+    "scikit-learn",
+    "streamlit",
+    "openpyxl",
+    "pydeck",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
